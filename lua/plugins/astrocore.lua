@@ -129,5 +129,10 @@ return {
       maps.n["<space>tw"] = maps.n["<Leader>uw"]   -- Toggle wrap
       maps.n["<space>ty"] = maps.n["<Leader>uy"]   --  Toggle syntax highlight
     end
+    -- Neovim 0.13 将 diffopt 改为 map，覆盖 AstroNvim v5 的 list_extend 结果
+    local diffopt = vim.opt.diffopt:get()
+    if opts.options and opts.options.opt and not vim.islist(diffopt) then
+      opts.options.opt.diffopt = vim.tbl_extend("force", diffopt, { algorithm = "histogram", linematch = "60" })
+    end
   end
 }

@@ -40,6 +40,6 @@
 return {
   "williamboman/mason.nvim",
   opts = {
-    install_root_dir = '/Users/linfee/.nvim.astro/data/mason',
+    install_root_dir = vim.fn.stdpath("data") .. "/mason",
   },
 }
