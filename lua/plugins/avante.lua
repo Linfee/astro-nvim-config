@@ -80,7 +80,6 @@ return {
     hints = { enabled = true },
     windows = {
       --- 打开窗口的设置
-      wrap = true, -- 自动换行
       width = 30, -- 侧边栏宽度
       sidebar_header = {
         align = "center",
@@ -106,6 +105,7 @@ return {
     "stevearc/dressing.nvim",
     "nvim-lua/plenary.nvim",
     "MunifTanjim/nui.nvim",
+    { "ColinKennedy/mega.cmdparse", dependencies = { "ColinKennedy/mega.logging" } },
     --- 可选依赖
     "echasnovski/mini.pick", -- 用于文件选择器
     "nvim-telescope/telescope.nvim", -- 用于文件选择器
